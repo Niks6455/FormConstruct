@@ -1,0 +1,33 @@
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.numberInput {
+  width: 80px;
+  flex-shrink: 0;
+}
+
+.unitSelect {
+  width: 72px;
+  flex-shrink: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.unitSelect:focus {
+  outline: none;
+  border-color: var(--accent);
+}

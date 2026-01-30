@@ -1,0 +1,23 @@
+.tab {
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: 8px 8px 0 0;
+  margin-bottom: -1px;
+  font-family: inherit;
+
+  &:hover {
+    color: var(--text-primary);
+  }
+
+  &_active {
+    color: var(--accent);
+    background: var(--bg-primary);
+    border: 1px solid var(--border);
+    border-bottom-color: var(--bg-primary);
+  }
+}

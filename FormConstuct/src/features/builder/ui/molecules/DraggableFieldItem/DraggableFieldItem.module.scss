@@ -1,0 +1,22 @@
+.item {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-primary);
+  cursor: grab;
+  font-size: 14px;
+  transition: background 0.15s, box-shadow 0.15s;
+
+  &:hover {
+    background: var(--bg-hover);
+  }
+
+  &:active {
+    cursor: grabbing;
+  }
+
+  &_dragging {
+    opacity: 0.5;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+}

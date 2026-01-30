@@ -1,0 +1,51 @@
+.panel {
+  width: 280px;
+  min-width: 280px;
+  background: var(--bg-secondary);
+  border-left: 1px solid var(--border);
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.optionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.styleActions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.styleActions button {
+  flex: 1;
+}
+
+.appearanceGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.appearanceSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.appearanceSectionTitle {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}

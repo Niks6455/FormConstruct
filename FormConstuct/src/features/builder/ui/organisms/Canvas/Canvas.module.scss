@@ -1,0 +1,23 @@
+.canvas {
+  flex: 1;
+  min-width: 0;
+  background: var(--bg-canvas);
+  padding: 24px;
+  overflow: auto;
+}
+
+.dropZone {
+  min-height: 200px;
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.2s, background 0.2s;
+
+  &_dragOver {
+    border-color: var(--accent);
+    background: var(--bg-drop);
+  }
+}
